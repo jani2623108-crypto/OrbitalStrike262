@@ -1,0 +1,15 @@
+# Maximale Zielentfernung in Blöcken
+max-range: 250
+
+# Maximale Werte im Menü
+max-amount: 36
+max-delay-seconds: 120
+
+nuke:
+  power: 30.0      # Stärke der zentralen Explosion (TNT = 4.0) -> hohe Werte können laggen!
+  tnt-count: 60    # Anzahl zusätzlicher TNT, die herumfliegen
+  radius: 12.0     # Streuradius der TNT
+
+stab:
+  power: 6.0       # Stärke pro Explosion im Schacht
+  step: 3          # Abstand zwischen den Explosionen nach unten (Blöcke)

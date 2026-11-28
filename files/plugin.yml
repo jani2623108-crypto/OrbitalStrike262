@@ -1,0 +1,16 @@
+name: OrbitalRod
+version: 1.0.0
+main: de.orbital.OrbitalPlugin
+api-version: '1.21'
+description: Orbital Strike Rods (Nuke / Stab / Pearl)
+
+commands:
+  "262orbital":
+    description: Öffnet das Orbital-Rod-Menü
+    usage: /262orbital
+    permission: orbital.use
+
+permissions:
+  orbital.use:
+    description: Erlaubt /262orbital
+    default: op
